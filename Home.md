@@ -10,7 +10,7 @@
 ## Requisitos
 
 * **Mínimo (8GB RAM total, integrada):** Asigna 4GB a Minecraft, todo en LOW, sin shaders. Esperado 25-45 FPS. Cierra Chrome/Discord.
-* **Recomendado (8GB + GTX 1650 / RTX 3050):** Asigna 5-6GB, medio, 45-75 FPS.
+* **Recomendado (8GB+ RAM, sin importar la gráfica):** No necesitas dedicada — con integrada moderna (Vega 8+, Radeon 610M+, Iris Xe/UHD) y RAM en dual channel va en medio a 45-75 FPS asignando 5-6GB. Lo que manda es CPU de un hilo + RAM, no la GPU. Probado en laptop R5 3450U + 16 GB con integrados.
 * **Óptimo (16GB + dedicada):** Asigna 6-8GB, 75-130 FPS con shaders ligeros.
 * **No recomendado:** Asignar 8GB en sistema de 8GB (dejas 0 a Windows y se congela).
 
