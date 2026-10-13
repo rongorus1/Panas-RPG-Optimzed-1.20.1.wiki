@@ -1,5 +1,7 @@
 # Panas RPG - Guía de Rendimiento
-**137 mods | 1.20.1 Forge 47.4.10 | Optimizado para 8GB y laptops**
+**240 mods | 1.20.1 Forge 47.4.10 | 6–8 GB RAM recomendados**
+
+> [[Instalacion]] · [[Libro-guia]] · [[Clases-Skill-Tree]] · [[Misiones]] · [[Resource-Packs]] · [[FAQ]] · [[Solucion-de-problemas]]
 
 > Panas RPG une ingeniería Create, dungeons y cocina en un mundo vivo. Esta guía reúne las mejores técnicas de optimización probadas en packs pesados (inspiradas en los packs más descargados) para que juegues fluido incluso en PC modesta.
 
@@ -59,7 +61,7 @@ Tu pack ya incluye lo que usan los packs más optimizados del mercado:
 - **Noisium + Saturn + Clumps + AI Improvements + Smooth Boot** - worldgen y mobs (añadidos en V1.2)
 - **BadOptimizations + EntityCulling + Fast Noise (zfastnoise/gnetum/ixeris)** - micro-optimizaciones que suman 10-20 FPS
 
-Mantener `ModernFix` con `dynamic_resources=true` y `deduplicate_location=true` te ahorra 50-80MB y carga 2x más rápido con 137 mods.
+Mantener `ModernFix` con `dynamic_resources=true` y `deduplicate_location=true` te ahorra 50-80MB y carga 2x más rápido con 240 mods.
 
 ---
 
@@ -93,9 +95,15 @@ Mantener `ModernFix` con `dynamic_resources=true` y `deduplicate_location=true` 
 |---|---|---|
 | `OutOfMemory` al explorar | Asignaste 8GB en sistema de 8GB | Baja a 4GB y cierra Chrome |
 | Tirones cada 10s | `Render 14` + Terralith | Baja a 8 y `Simulation 6` |
-| GPU 100% ventiladores a tope | `maxFps 150 + GPUTape` | Quita GPUTape, pon `maxFps 60` |
+| GPU 100% ventiladores a tope | `maxFps 150` (GPUTape, eliminado del pack en V1.2) | Pon `maxFps 60` + VSync |
 | Mundo tarda 3 min en cargar | `ModernFix` sin `dynamic_resources` | Activa `dynamic_resources=true` en `modernfix-mixins.properties` |
 
 ---
 
-*Creado para Panas RPG - 1.20.1 Forge. Inspirado en las mejores prácticas de packs optimizados destacados. ¿Dudas? Discord del proyecto.*
+## 7. Versiones y ayuda
+
+- **Versión actual:** 1.7.3 (240 mods) — ver [[Misiones]] y el [CHANGELOG](https://github.com/rongorus1/Panas-RPG-Optimzed-1.20.1/blob/main/CHANGELOG.md)
+- **Descargas:** [Releases](https://github.com/rongorus1/Panas-RPG-Optimzed-1.20.1/releases) · [CurseForge](https://www.curseforge.com/minecraft/modpacks/panasrs-v-1) · [Launcher no-premium](https://github.com/rongorus1/LauncherPanasRPG/releases)
+- **Web del proyecto:** https://rongorus1.github.io/Web-Panas-RPG/#inicio
+
+*Creado para Panas RPG - 1.20.1 Forge. ¿Dudas? Discord del proyecto.*

@@ -1,0 +1,1 @@
+Discord del proyecto · [Web](https://rongorus1.github.io/Web-Panas-RPG/#inicio) · [Releases](https://github.com/rongorus1/Panas-RPG-Optimzed-1.20.1/releases) · [Launcher no-premium](https://github.com/rongorus1/LauncherPanasRPG/releases) · Licencia MIT
