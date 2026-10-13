@@ -54,12 +54,12 @@ En `Opciones -> Video -> Shaders (Oculus)`:
 
 ## 3. Mods que ya te ayudan (no los quites)
 
-Tu pack ya incluye lo que usan los packs más optimizados del mercado:
+Tu pack ya incluye lo que usan los packs más optimizados del mercado (verificado en la 1.7.3):
 
-- **Embeddium + Oculus** (port de Sodium/Iris) - base de FPS
-- **Canary** (port de Lithium) + **FerriteCore** + **ModernFix** - RAM y ticks
-- **Noisium + Saturn + Clumps + AI Improvements + Smooth Boot** - worldgen y mobs (añadidos en V1.2)
-- **BadOptimizations + EntityCulling + Fast Noise (zfastnoise/gnetum/ixeris)** - micro-optimizaciones que suman 10-20 FPS
+- **Embeddium + Oculus + ModernFix 5.27.83 + FerriteCore + EntityCulling 1.10.5 + ImmediatelyFast + Starlight + Radium** - base de FPS y render
+- **BadOptimizations + AllTheLeaks + MemGuard + GPUMemLeakFix** - memoria y GPU (+ GPUTape solo debug)
+- **SmoothChunk + Clumps + AI Improvements + Smooth Boot + Chunksending + Connectivity + Cerulean + Saturn** - worldgen, chunks y mobs
+- **Ruido rápido** (zfastnoise, flerovium, gnetum, bocchium) + **guardado async** (FastSuite, FastAsyncWorldSave) + **logs async** (Ixeris, Kerria, Asynclogger)
 
 Mantener `ModernFix` con `dynamic_resources=true` y `deduplicate_location=true` te ahorra 50-80MB y carga 2x más rápido con 240 mods.
 
