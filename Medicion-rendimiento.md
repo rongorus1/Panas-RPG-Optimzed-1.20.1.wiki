@@ -1,0 +1,32 @@
+# Medir rendimiento (protocolo)
+
+Sin medición no hay optimización: sigue este protocolo antes y después de cada cambio.
+
+## Qué medir
+
+- **MSPT** (ms por tick): F3 → pie chart, o `/spark tps` y `/spark profiler`. Objetivo: **< 40 MSPT** estables.
+- **FPS**: con tus ajustes habituales (los de la [[Home|Guía de Rendimiento]]).
+- Mismos condiciones siempre: **mismo mundo, mismo seed, mismo punto, mismo render distance, 5 min** de juego (2 min quieto + 3 min explorando).
+
+## Comandos Spark
+
+- `/spark profiler start` → juega 5 min → `/spark profiler stop` (genera link con el reporte).
+- `/spark tps` — TPS/MSPT/CPU actual e histórico.
+- `/spark gc` — memoria y recolector.
+
+## JVM recomendada (PrismLauncher → Ajustes → Java)
+
+```
+-Xms4G -Xmx6G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200
+```
+
+Ajusta `-Xmx` a tu RAM: 6 GB asignado (PC 8 GB) u 8 GB (PC 16 GB). Nunca asignes toda tu RAM.
+
+## Cambios aplicados (release optimización)
+
+- AI-Improvements: `remove_look_random = true` (idle) + look controller cacheado.
+- Spawns: Foliaath 70→45, Gazelle 40→28 (outliers; resto intacto).
+- ModernFix: +`clear_mixin_classinfo`.
+- EntityCulling: 96/5 → 128/10 (menos CPU cullando).
+- Nuevos: Noisiumed 3.0.6 (worldgen) + Spark 1.10.53 (medición).
+- Limpieza: fuera `.duplicate` y configs huérfanas (c2me, canary, lithium, DistantHorizons).

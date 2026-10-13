@@ -8,3 +8,4 @@
 - [[FAQ]] — preguntas frecuentes
 - [[Solucion-de-problemas]] — tabla de errores
 - [Guía de Rendimiento](Home) — FPS, ajustes y controles
+- [[Medicion-rendimiento]] — protocolo MSPT/FPS + JVM + Spark
