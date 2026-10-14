@@ -28,5 +28,7 @@ Ajusta `-Xmx` a tu RAM: 6 GB asignado (PC 8 GB) u 8 GB (PC 16 GB). Nunca asignes
 - Spawns: Foliaath 70→45, Gazelle 40→28 (outliers; resto intacto).
 - ModernFix: +`clear_mixin_classinfo`.
 - EntityCulling: 96/5 → 128/10 (menos CPU cullando).
-- Nuevos: Noisiumed 3.0.6 (worldgen) + Spark 1.10.53 (medición).
+- Nuevos: Noisiumed 3.0.6 (worldgen) + Spark 1.10.53 (medición) + AsyncParticles 20.1.4.1 (partículas async/GPU).
+- FPS visible: RuOK HUD activado (`Hud` + `HudFPS`); además ImmediatelyFast ya muestra FPS/MSPT en F3.
+- Kerria: `fastLightTextureUpload` activado.
 - Limpieza: fuera `.duplicate` y configs huérfanas (c2me, canary, lithium, DistantHorizons).
