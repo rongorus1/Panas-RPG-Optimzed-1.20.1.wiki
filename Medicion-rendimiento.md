@@ -32,3 +32,6 @@ Ajusta `-Xmx` a tu RAM: 6 GB asignado (PC 8 GB) u 8 GB (PC 16 GB). Nunca asignes
 - FPS visible: RuOK HUD activado (`Hud` + `HudFPS`); además ImmediatelyFast ya muestra FPS/MSPT en F3.
 - Kerria: `fastLightTextureUpload` activado.
 - Limpieza: fuera `.duplicate` y configs huérfanas (c2me, canary, lithium, DistantHorizons).
+- Combat Roll 1.3.3: mecánica de esquiva + corrige `combat_roll:recharge` (skill_tree/joyería).
+- GeckoLib: `"-"` placeholders corregidos en Born in Chaos (babyskeleton ×2, boneimp, scarletpersecutor) + espaciado Elokesa — 0 fallos de animación en log.
+- Nota: `critical_strike:chance` (3 bonus) sigue sin proveedor; C2ME descartado (sin build Forge 1.20.1).
