@@ -16,11 +16,13 @@ Sin medición no hay optimización: sigue este protocolo antes y después de cad
 
 ## JVM recomendada (PrismLauncher → Ajustes → Java)
 
+**La memoria solo en los campos de Prism** (Mín/Máx). En **Argumentos JVM** pega SOLO esto — sin `-Xms`/`-Xmx`, que Prism ya los pone y duplicarlos impide arrancar:
+
 ```
--Xms4G -Xmx6G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200
+-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200
 ```
 
-Ajusta `-Xmx` a tu RAM: 6 GB asignado (PC 8 GB) u 8 GB (PC 16 GB). Nunca asignes toda tu RAM.
+Máximo: 6 GB asignado (PC 8 GB) u 8 GB (PC 16 GB). Nunca asignes toda tu RAM.
 
 ## Cambios aplicados (release optimización)
 
